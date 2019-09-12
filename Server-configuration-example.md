@@ -2,8 +2,9 @@
 
 # server name
 sv_name "zCatch Server"
+sv_port 8303
 
-# rock password
+# root password
 sv_rcon_password "SECRED_PASSWORD"
 
 # 0: Hammer, 1: Gun, 2: Shotgun, 3:Grenade Launcher, 4: Laser Rifle, 5:Ninja, 6: Everything
