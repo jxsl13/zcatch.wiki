@@ -2,6 +2,9 @@
 
 # server name
 sv_name "zCatch Server"
+
+sv_motd "Welcome, this is a not yet fully working zCatch server.\n The basic zCatch rules apply, fair play, no cheating, no flaming, have fun.\n Type /help in order to receive help in regard to any possible questions you may have."
+
 sv_port 8303
 
 # root password
