@@ -22,6 +22,12 @@ sv_motd "Welcome and have fun. Write /help for more information."
 # Whether warmup should automatically start if there are not enough players to end a round.(1 enabled, 0 disabled)
 sv_warmup_autostart 1
 
+# logfile
+logfile "GENADE-"
+
+# add all maps to vote options.
+exec data/maps/maps.cfg
+
 ############################################################################
 # Anything below here should not be touched, unless you know what you do
 ############################################################################
