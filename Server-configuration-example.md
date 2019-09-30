@@ -32,6 +32,50 @@ logfile "GENADE-"
 exec data/maps/maps.cfg
 
 ############################################################################
+# Moderator configuration
+############################################################################
+
+# moderator rcon password
+sv_rcon_mod_password "MOD_PASSWORD"
+
+# can logout
+mod_command logout
+
+# can see player data
+mod_command status
+
+# can force votes with vote yes or vote no
+mod_command vote
+
+# can send server messages
+mod_command say
+
+# can move players to spectators if they are afk
+mod_command set_team
+
+# can see muted players
+mod_command mutes
+
+# can mute a player
+mod_command mute
+
+# can unmute a player from the muted list
+mod_command unmute
+
+# can see vote banned players
+mod_command votebans
+
+# can voteban a player
+mod_command voteban
+
+# can unvote ban a player from voteban list
+mod_command unvoteban
+
+# can unvoteban by client ID
+mod_command unvoteban_client
+
+
+############################################################################
 # Anything below here should not be touched, unless you know what you do
 ############################################################################
 
