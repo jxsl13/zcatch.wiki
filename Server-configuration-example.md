@@ -35,44 +35,45 @@ exec data/maps/maps.cfg
 # Moderator configuration
 ############################################################################
 
-# moderator rcon password
+# moderator rcon password ( 1 = allowed, 0 = not allowed)
+# by default everything is not allowed for moderators.
 sv_rcon_mod_password "MOD_PASSWORD"
 
 # can logout
-mod_command logout
+mod_command logout 1
 
 # can see player data
-mod_command status
+mod_command status 1
 
 # can force votes with vote yes or vote no
-mod_command vote
+mod_command vote 1
 
 # can send server messages
-mod_command say
+mod_command say 1
 
 # can move players to spectators if they are afk
-mod_command set_team
+mod_command set_team 1
 
 # can see muted players
-mod_command mutes
+mod_command mutes 1
 
 # can mute a player
-mod_command mute
+mod_command mute 1
 
 # can unmute a player from the muted list
-mod_command unmute
+mod_command unmute 1
 
 # can see vote banned players
-mod_command votebans
+mod_command votebans 1
 
 # can voteban a player
-mod_command voteban
+mod_command voteban 1
 
 # can unvote ban a player from voteban list
-mod_command unvoteban
+mod_command unvoteban 1
 
 # can unvoteban by client ID
-mod_command unvoteban_client
+mod_command unvoteban_client 1
 
 
 ############################################################################
