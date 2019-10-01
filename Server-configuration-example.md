@@ -42,6 +42,9 @@ sv_rcon_mod_password "MOD_PASSWORD"
 # can logout
 mod_command logout 1
 
+# can see accessible commands of moderators
+mod_command mod_status 1
+
 # can see player data
 mod_command status 1
 
