@@ -16,7 +16,7 @@ sv_weapon_mode 3
 # Can be either empty "", "redis" or "sqlite"
 sv_db_type "sqlite"
 
-# "Relative path to the sqlite3 database file."
+# Relative path to the sqlite3 database file.
 sv_db_sqlite_file "ranking.db"
 
 sv_map "ctf5"
