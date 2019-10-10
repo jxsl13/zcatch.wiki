@@ -81,7 +81,7 @@ mod_command ban 1
 # can unban people
 mod_command_unban
 
-# can see bans 1
+# can see bans
 mod_command bans 1
 
 
