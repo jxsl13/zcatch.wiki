@@ -42,9 +42,6 @@ sv_rcon_mod_password "MOD_PASSWORD"
 # can logout
 mod_command logout 1
 
-# can see accessible commands of moderators
-mod_command mod_status 1
-
 # can see player data
 mod_command status 1
 
@@ -77,6 +74,17 @@ mod_command unvoteban 1
 
 # can unvoteban by client ID
 mod_command unvoteban_client 1
+
+# can ban people
+mod_command ban 1
+
+# can unban people
+mod_command_unban
+
+# can see bans 1
+mod_command bans 1
+
+
 
 
 ############################################################################
