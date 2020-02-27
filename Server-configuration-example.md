@@ -79,7 +79,7 @@ mod_command unvoteban_client 1
 mod_command ban 1
 
 # can unban people
-mod_command_unban
+mod_command unban 1
 
 # can see bans
 mod_command bans 1
